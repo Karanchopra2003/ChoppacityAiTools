@@ -1,0 +1,89 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# TensorFlow / model temporary files
+*.h5
+*.tmp
+
+# Local databases
+*.db
+*.sqlite3
+
+# IDE and OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Personal documents
+docs/Karan_Chopra_Resume_10_30_2026.docx
+resume/pdf/Karan_Chopra_Resume_10_30_2026.pdf
+
+# Build artifacts
+backend/build/
+android/build/
+
+# Personal resume files
+assets/resume/docs/Karan_Chopra_Resume_10_30_2026.docx
+assets/resume/pdf/Karan_Chopra_Resume_10_30_2026.pdf
